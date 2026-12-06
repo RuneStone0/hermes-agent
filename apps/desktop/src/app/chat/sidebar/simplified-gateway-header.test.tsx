@@ -200,7 +200,6 @@ describe('the device row’s resting and folded states', () => {
     expect(live?.textContent).toBe(copy.connected)
     expect(live?.textContent).not.toContain('1 agent')
   })
-
 })
 
 describe('the unified device dropdown', () => {
